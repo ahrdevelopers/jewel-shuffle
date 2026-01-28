@@ -1,0 +1,21 @@
+<font>
+  <info aa="1" bold="0" charset="" face="numbers" italic="0" outline="0" padding="2,2,2,2" size="93" smooth="1" spacing="0,0" stretchH="100" unicode=""/>
+  <common base="75" lineHeight="93" packed="0" pages="1" scaleH="446" scaleW="327"/>
+  <pages>
+    <page file="numbers.png" id="0"/>
+  </pages>
+  <chars count="11">
+    <char chnl="15" height="70" id="48" page="0" width="42" x="455" xadvance="53" xoffset="6" y="372" yoffset="7"/>
+    <char chnl="15" height="70" id="49" page="0" width="18" x="976" xadvance="53" xoffset="13" y="194" yoffset="6"/>
+    <char chnl="15" height="68" id="50" page="0" width="43" x="621" xadvance="53" xoffset="6" y="372" yoffset="7"/>
+    <char chnl="15" height="70" id="51" page="0" width="43" x="576" xadvance="53" xoffset="6" y="358" yoffset="7"/>
+    <char chnl="15" height="70" id="52" page="0" width="48" x="849" xadvance="53" xoffset="4" y="357" yoffset="6"/>
+    <char chnl="15" height="68" id="53" page="0" width="43" x="666" xadvance="53" xoffset="5" y="372" yoffset="8"/>
+    <char chnl="15" height="70" id="54" page="0" width="42" x="411" xadvance="53" xoffset="6" y="372" yoffset="7"/>
+    <char chnl="15" height="68" id="55" page="0" width="42" x="282" xadvance="53" xoffset="7" y="412" yoffset="8"/>
+    <char chnl="15" height="70" id="56" page="0" width="44" x="899" xadvance="53" xoffset="5" y="357" yoffset="7"/>
+    <char chnl="15" height="70" id="57" page="0" width="42" x="499" xadvance="53" xoffset="6" y="372" yoffset="7"/>
+    <char chnl="15" height="82" id="47" page="0" width="30" x="543" xadvance="39" xoffset="4" y="372" yoffset="0"/>
+    <char chnl="15" height="1" id="32" page="0" width="1" x="989" xadvance="31" xoffset="4" y="98" yoffset="0"/>
+  </chars>
+</font>

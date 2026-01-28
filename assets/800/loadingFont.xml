@@ -1,0 +1,21 @@
+<font>
+  <info aa="1" bold="0" charset="" face="loadingFont" italic="0" outline="0" padding="2,2,2,2" size="55" smooth="1" spacing="0,0" stretchH="100" unicode=""/>
+  <common base="41" lineHeight="55" packed="0" pages="1" scaleH="508" scaleW="190"/>
+  <pages>
+    <page file="loadingFont.png" id="0"/>
+  </pages>
+  <chars count="11">
+    <char chnl="15" height="42" id="48" page="0" width="25" x="1" xadvance="32" xoffset="4" y="88" yoffset="1"/>
+    <char chnl="15" height="42" id="49" page="0" width="11" x="111" xadvance="32" xoffset="8" y="45" yoffset="0"/>
+    <char chnl="15" height="41" id="50" page="0" width="26" x="1" xadvance="32" xoffset="4" y="45" yoffset="1"/>
+    <char chnl="15" height="42" id="51" page="0" width="25" x="84" xadvance="32" xoffset="4" y="45" yoffset="1"/>
+    <char chnl="15" height="42" id="52" page="0" width="28" x="44" xadvance="32" xoffset="2" y="1" yoffset="0"/>
+    <char chnl="15" height="41" id="53" page="0" width="26" x="29" xadvance="32" xoffset="3" y="45" yoffset="1"/>
+    <char chnl="15" height="42" id="54" page="0" width="25" x="102" xadvance="32" xoffset="4" y="1" yoffset="1"/>
+    <char chnl="15" height="41" id="55" page="0" width="25" x="28" xadvance="32" xoffset="4" y="88" yoffset="1"/>
+    <char chnl="15" height="42" id="56" page="0" width="26" x="74" xadvance="32" xoffset="3" y="1" yoffset="1"/>
+    <char chnl="15" height="42" id="57" page="0" width="25" x="57" xadvance="32" xoffset="4" y="45" yoffset="1"/>
+    <char chnl="15" height="42" id="37" page="0" width="41" x="1" xadvance="48" xoffset="4" y="1" yoffset="0"/>
+    <char chnl="15" height="1" id="32" page="0" width="1" x="124" xadvance="19" xoffset="4" y="45" yoffset="0"/>
+  </chars>
+</font>

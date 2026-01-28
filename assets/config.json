@@ -1,0 +1,6 @@
+{
+  "supportedLanguages": ["en", "de", "es", "fr", "it", "br"],
+  "defaultLanguage": "en",
+  "showLanguages": true,
+  "fullscreenOption": false
+}
